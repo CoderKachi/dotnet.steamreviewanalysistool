@@ -1,2 +1,2 @@
-# KachiSteamReviewFetcher
+# SteamReviewAnalysisTool (dotnet)
 
